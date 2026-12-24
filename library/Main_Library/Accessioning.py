@@ -6,11 +6,11 @@
 # Initialising important paths
 #-----------------------------------------
 
-emp_data_path = r"C:\Users\HP\Desktop\training\Python\Library\Library_Data\Employee_details.csv"
-books_data_path = r"C:\Users\HP\Desktop\training\Python\library\Library_Data\Books_Data.xlsx"
-data_path = r"C:\Users\HP\Desktop\training\Python\Library\Library_Data\Data.xlsx"
-pre_mem_path = r"C:\Users\HP\Desktop\training\Python\Library\Library_Data\Pre_members_info.csv"
-notice_path_2 = r"C:\Users\HP\Desktop\training\Python\library\Library_Data\Notice2.txt"
+books_data_path = r"C:\Users\HP\Desktop\training\Python\Library_Project\library\Library_Data\Books_Data.xlsx"
+data_path = r"C:\Users\HP\Desktop\training\Python\Library_Project\library\Library_Data\Data.xlsx"
+pre_mem_path = r"C:\Users\HP\Desktop\training\Python\Library_Project\library\Library_Data\Pre_members_info.csv"
+emp_data_path = r"C:\Users\HP\Desktop\training\Python\Library_Project\library\Library_Data\Employee_details.csv"
+notice_path_2 = r"C:\Users\HP\Desktop\training\Python\Library_Project\library\Library_Data\Notice2.txt"
 
 #-----------------------------------------------
 # Import some important libraries : 
